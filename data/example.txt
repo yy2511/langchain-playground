@@ -1,0 +1,23 @@
+# LangChain 文本加载与分割示例
+# 
+# 这是一个关于 LangChain 基础组件的示例文档。
+# 我们将使用它来演示 TextLoader 的加载功能，
+# 以及不同 Document Splitter（文档分割器）的效果。
+
+## 1. 为什么需要分割？
+当文档过长（超过 LLM 的上下文窗口限制）时，我们需要将其分割成较小的块（Chunks）。
+合理的分割不仅能解决长度限制问题，还能提高检索（RAG）的准确性，因为每个块的语义更集中。
+
+## 2. 常见的分割器
+LangChain 提供了多种分割器，最常用的是：
+- CharacterTextSplitter: 基于字符（如换行符）进行简单分割。
+- RecursiveCharacterTextSplitter: 递归字符分割器，它会尝试按顺序使用不同的分隔符（如段落、换行、句号等）来分割，尽量保持语义的完整性。
+
+## 3. 示例代码
+```python
+def hello():
+    print("Hello, World!")
+```
+
+这是一段结尾的文本，用来测试分割器的边界情况。
+希望你能通过这个示例理解 LangChain 的数据处理流程。

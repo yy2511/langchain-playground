@@ -1,0 +1,13 @@
+
+LangChain 是一个用于构建基于大语言模型 (LLM) 的应用程序的框架。
+它的核心概念包括：
+1. Components (组件)：用于处理语言模型的构建块，如 Prompt Templates, Models, Output Parsers。
+2. Chains (链)：将多个组件组合在一起以完成特定任务。
+3. Agents (智能体)：让模型根据目标自主决定调用哪些工具。
+4. Memory (记忆)：在对话中保持状态。
+5. Retrieval (检索)：从外部数据源获取相关信息并提供给模型。
+
+关于 VectorStore (向量存储)：
+向量存储负责存储嵌入向量 (Embeddings) 并提供向量检索功能。
+常见的向量数据库有 Chroma, FAISS, Pinecone, Milvus 等。
+在 LangChain 中，我们通常使用 Embeddings 类（如 OpenAIEmbeddings）将文本转换为向量。
